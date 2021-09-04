@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<PropertyList>
+
+  <name type="string">take-off</name>
+
+  <description>
+    The plane will be ready for take off, with engines running.
+  </description>
+
+  <overlay>
+    <environment>
+      <overlay type="bool">true</overlay>
+    </environment>
+
+    <sim>
+      <signals>
+        <quickstart>1</quickstart>
+      </signals>
+    </sim>
+  </overlay>
+</PropertyList>

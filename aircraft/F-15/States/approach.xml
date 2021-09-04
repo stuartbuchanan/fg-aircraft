@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<PropertyList>
+
+  <name type="string">approach</name>
+
+  <description>
+    The plane will be on approach at 290kts.  Max gear extention 300kts, flaps 250kts.
+  </description>
+
+  <overlay>
+    <environment>
+      <overlay type="bool">true</overlay>
+    </environment>
+
+    <sim>
+      <presets>
+        <airspeed-kt type="double">290</airspeed-kt>
+      </presets>
+      <signals>
+        <quickstart>1</quickstart>
+      </signals>
+    </sim>
+  </overlay>
+</PropertyList>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<PropertyList>
+
+  <name type="string">cruise</name>
+
+  <description>
+    In cruise flight at 400kts
+  </description>
+
+  <overlay>
+    <environment>
+      <overlay type="bool">true</overlay>
+    </environment>
+
+    <sim>
+      <presets>
+        <airspeed-kt type="double">400</airspeed-kt>
+      </presets>
+      <signals>
+        <quickstart>1</quickstart>
+      </signals>
+    </sim>
+  </overlay>
+</PropertyList>

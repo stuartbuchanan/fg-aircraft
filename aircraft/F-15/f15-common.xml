@@ -1337,6 +1337,10 @@
         <instrumentation>
             <path>Aircraft/F-15/Systems/instrumentation.xml</path>
         </instrumentation>
+        <state include="States/parked.xml"   n="0"/>
+        <state include="States/take-off.xml" n="1"/>
+        <state include="States/cruise.xml"   n="2"/>
+        <state include="States/approach.xml" n="3"/>
     </sim>
 	
 	<autopilot n="0">
@@ -2386,6 +2390,7 @@
             <file>Aircraft/F-15/Nasal/weapons.nas</file>
             <file>Aircraft/F-15/Nasal/ext_stores.nas</file>
             <file>Aircraft/F-15/Nasal/crash-and-stress.nas</file>
+            <file>Aircraft/F-15/Nasal/state.nas</file>
         </aircraft>
         <environment>
             <file>Nasal/environment.nas</file>

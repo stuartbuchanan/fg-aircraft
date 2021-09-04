@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<PropertyList>
+
+  <name type="string">parked</name>
+
+  <description>
+    The plane is parked, in a cold and dark state.
+  </description>
+
+  <overlay>
+    <environment>
+      <overlay type="bool">true</overlay>
+    </environment>
+
+    <sim>
+      <signals>
+        <cold-and-dark>1</cold-and-dark>
+      </signals>
+    </sim>
+  </overlay>
+</PropertyList>
