@@ -1,0 +1,73 @@
+<PropertyList>
+  <name type="string" n="0">approach</name>
+  <description type="string">Final approach to a runway.  Everything out - gear, flaps, speed-brakes.</description>
+  <overlay>
+    <controls>
+      <engines>
+        <engine n="0">
+          <throttle>0.75</throttle>
+        </engine>
+        <engine n="1">
+          <throttle>0.75</throttle>
+        </engine>
+      </engines>
+      <flight>
+        <elevator-trim>0.0</elevator-trim>
+        <flaps>1.0</flaps>
+        <!-- <speedbrake>1.0</speedbrake> -->
+        <spoilers-armed>true</spoilers-armed>
+      </flight>
+      <gear>
+        <tailhook>false</tailhook>
+        <gear-down>true</gear-down>
+      </gear>
+    </controls>
+    <engines>
+      <engine n="0">
+        <cutoff>0</cutoff>
+        <out-of-fuel>0</out-of-fuel>
+        <running>1</running>
+      </engine>
+      <engine n="1">
+        <cutoff>0</cutoff>
+        <out-of-fuel>0</out-of-fuel>
+        <running>1</running>
+      </engine>
+    </engines>
+    <fdm>
+      <jsbsim>
+        <fcs>
+          <flap-cmd-norm>1.0</flap-cmd-norm>
+          <flap-pos-norm>1.0</flap-pos-norm>
+        </fcs>
+        <propulsion>
+          <set-running>-1</set-running><!-- -1 value sets all engines running -->
+          <starter_cmd>1</starter_cmd>
+          <cutoff_cmd>1</cutoff_cmd>
+          <magneto_cmd>3</magneto_cmd>
+        </propulsion>
+      </jsbsim>
+    </fdm>
+    <sim>
+      <model>
+        <f-14b>
+          <controls>
+            <gear>
+              <ld-gear-handle-anim>-1.0</ld-gear-handle-anim>
+            </gear>
+            <pilots-displays>
+              <mode>
+                <!-- HUD Mode.  Only one of these should be set to true -->
+                <aa-bt type="bool">false</aa-bt>
+                <ag-bt type="bool">false</ag-bt>
+                <cruise-bt type="bool">false</cruise-bt>
+                <ldg-bt type="bool">true</ldg-bt>
+                <to-bt type="bool">false</to-bt>
+              </mode>
+            </pilots-displays>
+          </controls>
+        </f-14b>
+      </model>
+    </sim>
+  </overlay>
+</PropertyList>

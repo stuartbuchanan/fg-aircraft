@@ -1,0 +1,79 @@
+<PropertyList>
+  <name type="string" n="0">cruise</name>
+  <overlay>
+    <controls>
+      <engines>
+        <engine n="0">
+          <cutoff>0</cutoff>
+          <throttle>0.75</throttle>
+        </engine>
+        <engine n="1">
+          <cutoff>0</cutoff>
+          <throttle>0.75</throttle>
+        </engine>
+      </engines>
+      <flight>
+        <elevator-trim>0.0</elevator-trim>
+        <flaps>0.0</flaps>
+        <speedbrake>0.0</speedbrake>
+        <spoilers-armed>false</spoilers-armed>
+      </flight>
+      <gear>
+        <tailhook>false</tailhook>
+        <gear-down>false</gear-down>
+      </gear>
+    </controls>
+    <engines>
+      <engine n="0">
+        <cutoff>0</cutoff>
+        <out-of-fuel>0</out-of-fuel>
+        <run>1</run>
+      </engine>
+      <engine n="1">
+        <cutoff>0</cutoff>
+        <out-of-fuel>0</out-of-fuel>
+        <run>1</run>
+      </engine>
+    </engines>
+    <fdm>
+      <jsbsim>
+        <propulsion>
+          <set-running>-1</set-running><!-- -1 value sets all engines running -->
+          <starter_cmd>1</starter_cmd>
+          <cutoff_cmd>1</cutoff_cmd>
+        </propulsion>
+      </jsbsim>
+    </fdm>
+    <sim>
+      <model>
+        <f-14b>
+          <controls>
+            <hud>
+              <on-off>1</on-off>
+            </hud>
+            <VDI>
+              <on-off>1</on-off>
+            </VDI>
+            <HSD>
+              <on-off>1</on-off>
+            </HSD>
+            <electrics>
+              <emerg-flt-hyd-switch>0</emerg-flt-hyd-switch>
+              <emerg-gen-guard-level>0</emerg-gen-guard-level>
+              <emerg-gen-switch>1</emerg-gen-switch>
+              <l-gen-switch>1</l-gen-switch>
+              <master-test-switch>1</master-test-switch>
+              <r-gen-switch>1</r-gen-switch>
+            </electrics>
+            <SAS>
+              <yaw>1</yaw>
+              <roll>1</roll>
+              <pitch>1</pitch>
+            </SAS>
+          </controls>
+        </f-14b>
+      </model>
+<!--      <quickstart>1</quickstart> -->
+    </sim>
+</overlay>
+</PropertyList>
